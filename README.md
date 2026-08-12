@@ -1,4 +1,5 @@
 # monorepo-dep-graph
+![CI](https://github.com/FerrowAI/monorepo-dep-graph/actions/workflows/ci.yml/badge.svg)
 
 Build a workspace dependency graph from `package.json` objects: topological build order, cycle
 detection, affected-package analysis, and DOT export for graphviz. Strict TypeScript, zero runtime
