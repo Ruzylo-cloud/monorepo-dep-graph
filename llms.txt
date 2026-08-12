@@ -1,0 +1,27 @@
+# monorepo-dep-graph
+
+> Build a workspace dependency graph from package.json files: topological build order, cycle detection, affected-package analysis, and DOT export.
+
+This library builds an internal-only dependency graph from a monorepo's workspace packages — you
+supply `{path, pkg}[]` (or use the included fs helper to read `package.json` from an explicit list
+of directories; no glob dependency, you resolve the workspace directory list yourself). It computes
+a topological build order (dependencies before dependents), detects cycles and names the exact cycle
+path, finds every package downstream of a changed one (`affected()`), and exports the graph as DOT
+for graphviz.
+
+## API
+
+- `readWorkspacePackages(dirs: string[]): WorkspacePackage[]` — fs helper, reads package.json from each directory
+- `buildGraph(workspacePackages: WorkspacePackage[]): DependencyGraph`
+- `topologicalOrder(graph: DependencyGraph): TopoResult`
+- `affected(graph: DependencyGraph, changedPackage: string): Set<string>`
+- `toDot(graph: DependencyGraph, name?: string): string`
+- Types: `PackageJsonLike`, `WorkspacePackage`, `DependencyGraph`, `TopoResult`, `CycleError`
+
+## Install
+
+```
+npm install monorepo-dep-graph
+```
+
+Part of the Ferrow open-source toolkit: https://github.com/Ruzylo-cloud/ferrow-toolkit — sponsored by https://ferrow.ai
