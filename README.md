@@ -59,4 +59,4 @@ Renders the graph as a DOT digraph for graphviz.
 - No glob/workspace-pattern resolution — `readWorkspacePackages` takes an explicit directory list.
 
 ---
-Part of the [ferrow-toolkit](https://github.com/Ruzylo-cloud/ferrow-toolkit) collection · Sponsored by [Ferrow](https://ferrow.ai)
+Part of the [ferrow-toolkit](https://github.com/FerrowAI/ferrow-toolkit) collection · Sponsored by [Ferrow](https://ferrow.ai)
