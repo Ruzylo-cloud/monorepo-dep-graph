@@ -1,5 +1,5 @@
 {
-  "name": "monorepo-dep-graph",
+  "name": "@ferrow/monorepo-dep-graph",
   "version": "1.0.0",
   "description": "Build a workspace dependency graph from package.json files: topological build order, cycle detection, affected-package analysis, and DOT export. Zero runtime dependencies.",
   "main": "dist/index.js",

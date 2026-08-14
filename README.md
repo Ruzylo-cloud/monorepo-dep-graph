@@ -1,4 +1,8 @@
 # monorepo-dep-graph
+
+```sh
+npm install @ferrow/monorepo-dep-graph
+```
 ![CI](https://github.com/FerrowAI/monorepo-dep-graph/actions/workflows/ci.yml/badge.svg)
 
 Build a workspace dependency graph from `package.json` objects: topological build order, cycle

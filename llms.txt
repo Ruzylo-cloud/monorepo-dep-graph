@@ -21,7 +21,7 @@ for graphviz.
 ## Install
 
 ```
-npm install monorepo-dep-graph
+npm install @ferrow/monorepo-dep-graph
 ```
 
 Part of the Ferrow open-source toolkit: https://github.com/FerrowAI/ferrow-toolkit — sponsored by https://ferrow.ai
